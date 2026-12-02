@@ -1,0 +1,14 @@
+1 # Ambiente virtual (cada um cria o seu)
+2 .venv/
+3 venv/
+4
+5 # Arquivos gerados pelo Python
+6 __pycache__/
+7 *.pyc
+8
+9 # Banco local (recrie com: python manage.py migrate)
+10 db.sqlite3
+11
+12 # Sistema e editor
+13 .DS_Store
+14 .vscode/
